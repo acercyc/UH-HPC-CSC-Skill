@@ -6,7 +6,7 @@ individual files. However, the encrypted datasets may contain large amounts
 of files and in those cases doing encryption or decryption file-by-file
 can be too laborious.
 
-This document provides simple scripting examples to
+These instructions provide simple scripting examples to
 illustrate how decryption process can be automatized.
 In practice automatized decryption process requires two
 functionalities:
@@ -37,7 +37,7 @@ export C4GH_PASSPHRASE
 ```
 
 Find command can be used to list all files that end with
-_.c4gh_ in a given directory (_data1_) and its' subdirectories.
+_.c4gh_ in a given directory (_data1_) and its subdirectories.
 This list can be used as an input for a _for loop_.
 
 ```bash

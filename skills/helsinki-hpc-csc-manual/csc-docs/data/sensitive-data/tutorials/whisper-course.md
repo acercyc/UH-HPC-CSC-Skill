@@ -15,13 +15,13 @@ This tutorial can be used in two ways:
   
 - [2. Collecting sensitive material via SD Connect](#2-collecting-sensitive-material-via-sd-connect)
   
-- [3. Data import via SD Dektop](#3-data-import-via-sd-desktop)
+- [3. Data import via SD Desktop](#3-data-import-via-sd-desktop)
   
-- [4. Accessing Whisper in the virtual deskotp](#4-accessing-whisper-in-the-virtual-deskotp)
+- [4. Accessing Whisper in the virtual desktop](#4-accessing-whisper-in-the-virtual-desktop)
 
 - [5. Your first steps with Whisper](#5-your-first-steps-with-whisper)
 
-- [6 Accessing the trascript](#6-accessing-the-trascript)
+- [6 Accessing the transcript](#6-accessing-the-trascript)
 
 
 ## 1. Before you start
@@ -30,12 +30,12 @@ Before starting the work, make sure of the following:
 
 ### 1.1 You have a CSC user account
 
-If you do not have an account, [see instructions](../../../accounts/how-to-create-new-user-account.md#getting-an-account-without-haka-or-virtu).
+If you do not have an account, [see account instructions](../../../accounts/how-to-create-new-user-account.md#getting-an-account-without-haka-or-virtu).
 Note that for this exercise you will need to use both your Haka and CSC accounts, so make sure you remember the password for your CSC account.
 
 ### 1.2 You have two-factor authentication (MFA) enabled for your CSC account
 
-* [See instructions](../../../accounts/mfa.md).
+* [See MFA instructions](../../../accounts/mfa.md).
 
 ### 1.3 You are a member in a CSC project that has SD Desktop and SD Connect enabled
 
@@ -54,9 +54,9 @@ Record a short interview with your phone or laptop, asking the person next to yo
 * First name
 * What has been most interesting in this first part of the seminar
 
-The interview can be a video or an audio recording. Do not make it longer than one minute. If possible, name the interview file on your device so that it is easy to identify (do not use spaces or special characters in the name).
+The interview can be a video or an audio recording. Do not make it longer than one minute. Name the interview file on your device so that it is easy to identify (do not use spaces or special characters in the name).
 
-Alternativerly you can download this [example file](https://github.com/eglerean/handsondataprotection/blob/f4e70f010fc762ea88695da785e368dc37d92126/transcribe/JohnChowning041306_part1_1min.ogg)
+Alternatively you can download this [example file](https://github.com/eglerean/handsondataprotection/blob/f4e70f010fc762ea88695da785e368dc37d92126/transcribe/JohnChowning041306_part1_1min.ogg)
 
 ### 2.2 Upload the recording
 
@@ -85,7 +85,7 @@ If you are trying this tutorial on your own, switch to your laptop, log in to th
 The virtual desktop will be ready for use in approximately 30 minutes.
 
 
-### 3.2 Log in to the virtual deskop
+### 3.2 Log in to the virtual desktop
 
 * Switch to your laptop and log in to the [SD Desktop service](https://sd-desktop.csc.fi).
 * After logging in, you will be in the **Connections** view of the SD Desktop service.
@@ -123,17 +123,17 @@ In this step, you will create a secure connection between your virtual desktop (
 
 
 
-## 4 Accessing Whisper in the virtual deskotp
+## 4 Accessing Whisper in the virtual desktop
 
 ### 4.1 Installing Whisper (self‑paced setup)
 
 If you are following this tutorial as part of a course, you can skip this step and move to the next one. The instructor has already completed the necessary setup for you.
 
-If you are following this tutorial independently, please use the SD Software Installer to install Whisper on your virtual desktop by completing steps 1–4 as described [here](../sd-desktop-software.md)
+If you are following this tutorial independently, please use the SD Software Installer to install Whisper on your virtual desktop by completing steps 1–4 as described [in software installation guide](../sd-desktop-software.md)
 
 ### 4.2 Accessing Whisper (if already installed)
 
-If course instructure or if another member of your CSC project has already installed Whisper on the virtual desktop, you can easily access the software by following the steps below:
+If course instructor or if another member of your CSC project has already installed Whisper on the virtual desktop, you can easily access the software by following the steps below:
 
 * In the Data Gateway application navigate to: Home → Projects → SD-Connect → project_2000828 → tools-for-sddesktop
 * Copy the file sd-installer-ubuntu22.desktop from this folder  and paste it to the virtual desktop.
@@ -340,14 +340,13 @@ all — all formats
 
 This section explains how to run Whisper using the terminal directly, how to check available commands, and how to inspect the files created during transcription.
 Commands are typed into the terminal window and executed by pressing Return/Enter.
-The basic structure of commands is:
 
 The basic structure of commands is:
 
 ```bash
 command -option argument1 argument2
 ```
-##### 5.3.1 Checking your files in the terminal
+#### 5.3.1 Checking your files in the terminal
 
 Use the commands `ls` and `ls -l` to list the contents of the directory:
 
@@ -356,7 +355,7 @@ ls
 ls -l
 ```
 
-##### 5.3.2 Checking that Whisper is installed
+#### 5.3.2 Checking that Whisper is installed
 
 You can check that the whisper command is available by running:
 

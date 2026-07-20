@@ -1,4 +1,29 @@
 # Cloud services
+
+## New Ubuntu cloud image Resolute Raccoon 26.04, 11.05.2026
+
+The newest LTS (Long-Term Support) Ubuntu cloud image, Ubuntu-26.04, has been added to Pouta.
+
+## Storage quota change in cPouta and ePouta, 07.05.2026
+The storage quota in cPouta and ePouta has been updated. Instead of a single total limit, quotas are now defined per volume type.
+
+- Each volume type (capacity, standard, and standard.multiattach) now has its own separate quota.
+- The default quota for both capacity and standard volumes is 1000 GB per type. The standard.multiattach volume type is available upon request.
+
+If you need additional storage, please specify the volume type you would like to increase when submitting your request. For any questions or assistance, please contact CSC [Customer service](../contact.md).
+
+## Allas Web UI updates, 26.02.2026
+
+The [Allas Web UI](../../data/Allas/using_allas/allas-ui.md) has been updated with the following new features:
+
+- Buckets can now be made public directly from the web interface.
+- Objects can be previewed in the browser when the content type is supported.
+- A new **Info** view shows detailed object metadata, including content type, size, ETag, checksum, and last modified date
+
+## PostgreSQL 14 EOL approaching in Pukki, 25.2.2026
+
+As PostgreSQL 14's end-of-life date is set to arrive on 12th of November, 2026, support for it will be removed from Pukki by then. Users are recommended to upgrade their PostgreSQL 14 instances to PostgreSQL 17 well before the EOL date, as restoring from PostgreSQL 14 backups will stop working. Starting on the EOL date, any remaining PostgreSQL 14 instances will be upgraded to 17 by Pukki admins. [Further information can be found on this page](../../cloud/dbaas/postgres-14-eol.md).
+
 ## New Volume Type available in Pouta: Capacity Volumes, 14.1.2026
 
 We are releasing a new volume type in Pouta: Capacity Volumes. Capacity Volumes are designed for workloads that require large amounts of storage at a lower cost, such as data archiving, backups, and big data applications. Capacity Volumes offer a cost-effective solution for storing large datasets.

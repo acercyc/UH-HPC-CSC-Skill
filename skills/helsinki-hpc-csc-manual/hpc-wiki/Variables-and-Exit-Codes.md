@@ -1,13 +1,11 @@
-# Variables and Exit Codes
-
 Here you can find the compendium of scheduler environment variables and exit codes for a quick reference.
 
-## 1.0 INPUT ENVIRONMENT VARIABLES
+# 1.0 INPUT ENVIRONMENT VARIABLES
 
 Upon startup, sbatch will read and handle the options set in the following environment variables. Note that environment variables will override any options set in a batch script, and command line options will override any environment variables.
 
 | Variable Name | Equals |
-| --- | --- |
+|---------------|--------|
 | SBATCH_ACCOUNT | Same as -A, --account |
 | SBATCH_ACCTG_FREQ | Same as --acctg-freq |
 | SBATCH_ARRAY_INX | Same as -a, --array |
@@ -62,13 +60,12 @@ Upon startup, sbatch will read and handle the options set in the following envir
 | SLURM_EXIT_ERROR | Specifies the exit code generated when a Slurm error occurs (e.g. invalid options). This can be used by a script to distinguish application exit codes from various Slurm error conditions. |
 | SLURM_STEP_KILLED_MSG_NODE_ID=ID | If set, only the specified node will log when the job or step are killed by a signal. |
 
-
-## 2.0 OUTPUT ENVIRONMENT VARIABLES
+# 2.0 OUTPUT ENVIRONMENT VARIABLES
 
 The Slurm controller will set the following variables in the environment of the batch script.
 
 | Variable Name | Equals |
-| --- | --- |
+|---------------|--------|
 | BASIL_RESERVATION_ID | The reservation ID on Cray systems running ALPS/BASIL only. |
 | MPIRUN_NOALLOCATE | Do not allocate a block on Blue Gene L/P systems only. |
 | MPIRUN_NOFREE | Do not free a block on Blue Gene L/P systems only. |
@@ -78,7 +75,7 @@ The Slurm controller will set the following variables in the environment of the 
 | SBATCH_MEM_BIND_PREFER | Set to "prefer" if the --mem-bind option includes the prefer option. |
 | SBATCH_MEM_BIND_TYPE | Set to the memory binding type specified with the --mem-bind option. Possible values are "none", "rank", "map_map", "mask_mem" and "local". |
 | SBATCH_MEM_BIND_VERBOSE | Set to "verbose" if the --mem-bind option includes the verbose option. Set to "quiet" otherwise. |
-| SLURM_*_PACK_GROUP_# | For a heterogenous job allocation, the environment variables are set separately for each component. |
+| SLURM\_\*\_PACK_GROUP\_# | For a heterogenous job allocation, the environment variables are set separately for each component. |
 | SLURM_ARRAY_TASK_COUNT | Total number of tasks in a job array. |
 | SLURM_ARRAY_TASK_ID | Job array ID (index) number. |
 | SLURM_ARRAY_TASK_MAX | Job array's maximum ID (index) number. |
@@ -123,12 +120,12 @@ The Slurm controller will set the following variables in the environment of the 
 | SLURM_TOPOLOGY_ADDR_PATTERN | This is set only if the system has the topology/tree plugin configured. The value will be set component types listed in SLURM_TOPOLOGY_ADDR. Each component will be identified as either "switch" or "node". A period is used to separate each hardware component type. |
 | SLURMD_NODENAME | Name of the node running the job script. |
 
-## 3.0 JOB EXIT CODES
+# 3.0 JOB EXIT CODES
 
-The exit code from a batch job is a standard Unix termination signal and exit code 0 means successful completion. Codes 1-127 are generated from the job calling exit() with a non-zero value to indicate an error. Codes 129-255 represent jobs terminated by Unix signals. 
+The exit code from a batch job is a standard Unix termination signal and exit code 0 means successful completion. Codes 1-127 are generated from the job calling exit() with a non-zero value to indicate an error. Codes 129-255 represent jobs terminated by Unix signals. 
 
 | Signal Name | Signal Number | Exit Type | Reason |
-| --- | --- | --- | --- |
+|-------------|---------------|-----------|--------|
 | SIGHUP | 1 | Term | Hangup detected on controlling terminal or death of controlling process |
 | SIGINT | 2 | Term | Interrupt from keyboard |
 | SIGQUIT | 3 | Core | Quit from keyboard |
@@ -141,15 +138,17 @@ The exit code from a batch job is a standard Unix termination signal and exit co
 | SIGALRM | 14 | Term | Timer signal from alarm(2) |
 | SIGTERM | 15 | Term | Termination signal |
 
+
 | Exit Code | Reason |
-| --- | --- |
+|-----------|--------|
 | 9 | CPU time limit. |
 | 64 | Your job was running out of CPU time. Allocate more resources, eg. CPU time limit. |
 | 125 | An ErrMsg(severe) was reached. |
-| 127 | System has a problem, contact administrators. |
+| 127 | System has a problem![help](https://wiki.helsinki.fi/xwiki/resources/icons/silk/help.png?cache-version=1693230544000), contact administrators. |
 | 130 | Run out of CPU or swap time. If suspecting swap time, check for memory leaks. |
 | 131 | Run out of CPU or swap time. If suspecting swap time, check for memory leaks. |
 | 134 | The job killed with an abort signal, and you probably got core dumped. Possible causes: assert() or an ErrMsg(fatal) hit. Possible run-time bug. Use a debugger to find out what's wrong. |
 | 137 | The job was killed because it exceeded the time limit. |
 | 139 | Segmentation violation. Usually indicates a pointer error. |
 | 140 | The job exceeded the "wall clock" time limit (as opposed to the CPU time limit). |
+

@@ -1,5 +1,39 @@
 # Applications
 
+## CSC chemistry software stack on LUMI updated, 23.3.2026
+
+The chemistry software stack maintained by CSC on LUMI
+(`/appl/local/csc/soft/chem`) has been recompiled following the recent major
+LUMI upgrade. Modules and instructions for the following software have been
+updated:
+
+* [Amber](../../apps/amber.md)
+* [CP2K](../../apps/cp2k.md)
+* [GROMACS](../../apps/gromacs.md)
+* [LAMMPS](../../apps/lammps.md)
+* [NAMD](../../apps/namd.md)
+* [PLUMED](../../apps/plumed.md)
+* [Quantum ESPRESSO](../../apps/qe.md)
+
+At the same time, certain older module versions have been deprecated. In
+general, we recommend using the most recent software versions as they tend to
+have better performance and less bugs than older releases.
+
+Please contact [CSC Service Desk](../contact.md) if you notice any issues with
+the modules.
+
+## Schrödinger Maestro 2026.1, 12.3.2026
+
+[Schrödinger Maestro](../../apps/maestro.md) version 2026.1 has been installed
+and set as the default module on Puhti and Mahti. See
+[release notes](https://www.schrodinger.com/life-science/download/release-notes/)
+for a list of new features and improvements.
+
+## Geoconda 3.14.3, 5.3.2026
+
+New version of geoconda has been added to Puhti and Mahti. In this version unusually many new Python-libraries have been added, 
+but also several (unmaintained) libraries have been removed. See [geoconda](..//../apps/geoconda.md) page for all details.
+
 ## R 4.5.2 in r-env, 17.2.2026
 
 R version 4.5.2 is now available in [r-env](../../apps/r-env.md) in Puhti and Mahti and is set as the default version.
@@ -142,7 +176,7 @@ On LUMI, the 0.4.38 module fixes memory allocation instabilities that were prese
 
 ## Snakemake and Nextflow tutorials significantly improved
 
-Tutorials with major updates available for workflow tools: [Snakemake](../tutorials/snakemake-puhti.md) and [Nextflow](../tutorials/nextflow-tutorial.md). The tutorial describe different options for the installing and running the tools. Note also the new [master thesis by Antoni Gołoś comparing automated workflow approaches on supercomputers](https://urn.fi/URN:NBN:fi:aalto-202406164397).
+Tutorials with major updates available for workflow tools: [Snakemake](../../apps/snakemake.md) and [Nextflow](../../apps/nextflow.md). The tutorial describe different options for the installing and running the tools. Note also the new [master thesis by Antoni Gołoś comparing automated workflow approaches on supercomputers](https://urn.fi/URN:NBN:fi:aalto-202406164397).
 
 ## Schrödinger Maestro 2025.1, 6.2.2025
 
@@ -406,8 +440,8 @@ previously supported packages (e.g., DeepSpeed and Transformers).
 ## Snakemake, 23.2.2024
 
 An [application page for the Snakemake workflow tool](../../apps/snakemake.md)
-has been added to Docs CSC. Check it out, as well as the accompanying tutorial
-on [how to use Snakemake efficiently on Puhti](../tutorials/snakemake-puhti.md).
+has been added to Docs CSC. Check it out for details on
+[how to use Snakemake efficiently on Puhti](../../apps/snakemake.md).
 
 ## GROMACS 2024.0, 16.2.2024
 
@@ -618,7 +652,7 @@ instead.
 A wrapper for HyperQueue called `sbatch-hq` has been created to enable easy and efficient
 task farming, *i.e.* high-throughput computing workflows where the intention is to run many
 similar (non-MPI parallel, independent) commands/programs. [See the HyperQueue page for more
-details](../../apps/hyperqueue.md#task-farming-with-sbatch-hq-tool).
+details](../../apps/hyperqueue.md#task-farming-with-sbatch-hq).
 
 ## PyTorch 1.13, 9.12.2022
 

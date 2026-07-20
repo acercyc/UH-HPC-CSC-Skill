@@ -1,44 +1,28 @@
-# HPC Wiki (It-for-science / hpc)
+# University of Helsinki HPC wiki snapshot
 
-Local copy of the [University of Helsinki HPC Wiki](https://version.helsinki.fi/it-for-science/hpc/-/wikis/home) (It-for-science / hpc · GitLab). Downloaded page by page and reconstructed in this folder.
+This directory mirrors the current Markdown pages from the official
+[University of Helsinki HPC wiki](https://version.helsinki.fi/it-for-science/hpc/-/wikis/home). The wiki requires authentication; this local
+copy is an offline snapshot and may become stale. See [UPSTREAM.md](UPSTREAM.md) for provenance.
 
-**Original wiki:** https://version.helsinki.fi/it-for-science/hpc/-/wikis
+Content SHA-256: `ea00748c1725e3481ab4b53a5cd880b725adb5028e781f80409913468a9f65ce`
 
----
+Refresh date: `2026-07-20` (UTC)
 
-## Wiki pages
+## Refreshing the snapshot
 
-| Page | File |
-|------|------|
-| **Home** | [home.md](home.md) |
-| 1.0 Support Functions | [1.0-Support-Functions.md](1.0-Support-Functions.md) |
-| 2.0 Access | [2.0-Access.md](2.0-Access.md) |
-| 3.0 Software & Applications | [3.0-Software-and-Applications.md](3.0-Software-and-Applications.md) |
-| 4.0 Basic User Guide | [4.0-Basic-User-Guide.md](4.0-Basic-User-Guide.md) |
-| 5.0 Parallel Processing | [5.0-Parallel-Processing.md](5.0-Parallel-Processing.md) |
-| 6.0 Open On Demand (GUI) | [6.0-Open-On-Demand-GUI.md](6.0-Open-On-Demand-GUI.md) |
-| 7.0 Storage | [7.0-Storage.md](7.0-Storage.md) |
-| 8.0 Interoperability & Compatibilities | [8.0-Interoperability-and-Compatibilities.md](8.0-Interoperability-and-Compatibilities.md) |
-| 9.0 Containers and Software Installations | [9.0-Containers-and-Software-Installations.md](9.0-Containers-and-Software-Installations.md) |
-| Archive: Old Wiki – HPC Environment User Guide | [Archive-Old-Wiki-HPC-Environment-User-Guide.md](Archive-Old-Wiki-HPC-Environment-User-Guide.md) |
-| Crash Course (OLD) | [Crash-Course-OLD.md](Crash-Course-OLD.md) |
-| FAQ | [FAQ.md](FAQ.md) |
-| Garage | [Garage.md](Garage.md) |
-| GDB Debugger Cheat Sheet | [GDB-Debugger-Cheat-Sheet.md](GDB-Debugger-Cheat-Sheet.md) |
-| Variables and Exit Codes | [Variables-and-Exit-Codes.md](Variables-and-Exit-Codes.md) |
+Export the official wiki API response using an authenticated session, then run:
 
----
+```bash
+skills/helsinki-hpc-csc-manual/scripts/sync-uh-hpc-wiki.sh \
+  --source-json /path/to/uh-hpc-wikis.json \
+  --assets-dir /path/to/uh-hpc-uploads
+```
 
-## Structure (by topic)
+Alternatively, provide a GitLab access token without saving it in the repository:
 
-- **Start:** [Home](home.md)
-- **Support & access:** [1.0 Support Functions](1.0-Support-Functions.md), [2.0 Access](2.0-Access.md), [Garage](Garage.md)
-- **Software & environment:** [3.0 Software & Applications](3.0-Software-and-Applications.md), [4.0 Basic User Guide](4.0-Basic-User-Guide.md), [9.0 Containers](9.0-Containers-and-Software-Installations.md)
-- **Compute:** [5.0 Parallel Processing](5.0-Parallel-Processing.md), [6.0 Open On Demand (GUI)](6.0-Open-On-Demand-GUI.md)
-- **Storage & integration:** [7.0 Storage](7.0-Storage.md), [8.0 Interoperability & Compatibilities](8.0-Interoperability-and-Compatibilities.md)
-- **Reference:** [Variables and Exit Codes](Variables-and-Exit-Codes.md), [GDB Debugger Cheat Sheet](GDB-Debugger-Cheat-Sheet.md), [FAQ](FAQ.md)
-- **Archive & legacy:** [Archive: Old Wiki](Archive-Old-Wiki-HPC-Environment-User-Guide.md), [Crash Course (OLD)](Crash-Course-OLD.md)
+```bash
+UH_GITLAB_TOKEN=... skills/helsinki-hpc-csc-manual/scripts/sync-uh-hpc-wiki.sh
+```
 
----
-
-*Content sourced from https://version.helsinki.fi/it-for-science/hpc/-/wikis. For the latest updates, see the live wiki.*
+Review additions, modifications, renames, deletions, and referenced `uploads/` assets before
+committing. Re-running the script with identical source content is idempotent.

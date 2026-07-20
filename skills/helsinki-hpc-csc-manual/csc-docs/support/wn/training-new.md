@@ -1,5 +1,18 @@
 # Training & tutorials
 
+## Finnish translation for Docs CSC, 27.4.2026
+
+CSC’s end user guides and tutorials portal Docs CSC got an automatic Finnish translation, powered by a large language model. With this requested feature, the goal is to ensure that Finnish-speaking users can access the same information as English-speaking users, with translations kept continuously up to date. The translation became a part of the existing Docs CSC service component on 27.04.2026. 
+
+Because of the LLM translation, there might be some quality issues in the Finnish version. To account for this, we have an AI disclaimer in place. If you notice issues or want to give feedback, please [contact us](../contact.md). The translation tool will continue to be developed after the initial publication to ensure an even better experience for the Finnish-speaking users.
+
+[Read more about the translation](../translation.md)
+
+## New guide on how to organize courses using CSC services published, 2.3.2026
+
+A new guide on how to organize courses using CSC services has been published.
+[Read the guide here](../tutorials/services-for-courses.md)!
+
 ## Renewed research.csc.fi website launched, 26.02.2025
 
 In addition to a fresh new look, the _Services for research_ website has been restructured based on feedback from our users and following best User Interface and User Experience (UI/UX) design practices. The content has also been streamlined in a way which we hope will make finding information about CSC’s services easier. One of the new features&mdash;a pre-header for navigating between different CSC websites&mdash;has also been introduced to Docs CSC. [Read the blog at research.csc.fi to learn more.](https://research.csc.fi/2025/01/23/renewed-research-csc-fi-website-aims-to-clarify-cscs-service-offering-and-improve-end-user-communication/){ target=_blank }
@@ -127,7 +140,7 @@ A [best practice guide on managing data on Puhti and Mahti `scratch` disks](../t
 
 ## FireWorks workflow tool, 15.2.2022
 
-A [guide on using FireWorks](../../computing/running/fireworks.md) in CSC's computing environment has been released. The guide explains how to use an external MongoDB on Rahti as a backend database for FireWorks and how to launch workflows running parallel jobs through the batch queue system.
+A [guide on using FireWorks](../../apps/fireworks.md) in CSC's computing environment has been released. The guide explains how to use an external MongoDB on Rahti as a backend database for FireWorks and how to launch workflows running parallel jobs through the batch queue system.
 
 ## Accessing databases on Rahti from CSC supercomputers, 8.2.2022
 

@@ -68,7 +68,7 @@ circuit.cx(qreg[1], qreg[0])  # Controlled-X gate between the second qubit and f
 circuit.measure_all()  # Measure all qubits in the Quantum Register.
 ```
 
-Note that [`measure_all()`](https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.measure_all) creates it's own [`ClassicalRegister`](https://qiskit.org/documentation/stubs/qiskit.circuit.ClassicalRegister.html)!
+Note that [`measure_all()`](https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.measure_all) creates its own [`ClassicalRegister`](https://qiskit.org/documentation/stubs/qiskit.circuit.ClassicalRegister.html)!
 
 Now the circuit is created! If you wish you can see what your circuit looks like by adding a print statement `print(circuit.draw())` and quickly running the python script. 
 
@@ -98,7 +98,7 @@ First we need to set our provider and backend. The provider is the service which
 
 ### Transpiling the circuit
 
-This next step is where the quantum circuit you've just created is decomposed (transpiled) into it's basis gates. These basis gates are the actual quantum gates on the quantum computer. The process of decomposition involves turning the above Hadamard and controlled-x gates into something that can be physically run on the quantum computer. For Helmi and Q50, the basis gates are the entangling gate controlled-z and the one-qubit phased-rx gate. In Qiskit these are defined in the backend and can be printed with `backend.operation_names`. For more on the specs see [Topology Overview](specs.md)
+This next step is where the quantum circuit you've just created is decomposed (transpiled) into its basis gates. These basis gates are the actual quantum gates on the quantum computer. The process of decomposition involves turning the above Hadamard and controlled-x gates into something that can be physically run on the quantum computer. For Helmi and Q50, the basis gates are the entangling gate controlled-z and the one-qubit phased-rx gate. In Qiskit these are defined in the backend and can be printed with `backend.operation_names`. For more on the specs see [Topology Overview](specs.md)
 
 ```python
 circuit_decomposed = transpile(circuit, backend=backend)
@@ -246,7 +246,7 @@ This submits the job *interactively* meaning that the output will be printed str
     ```
 
 This can be submitted with `sbatch batch_script.sh` in the same directory as your python file. Jobs in the SLURM queue can be monitored through `squeue -u username` and after the job has completed your results can be found in the `quantumjob.oxxxxx` file. This can be printed to the terminal with `cat`. 
-To run on Helmi or Q50, you will need to specify the devices that you require. Here `Q5` represents Helmi and `Q50`represents the 50 qubit machine.
+To run on Helmi or Q50, you will need to specify the devices that you require. Here `Q5` represents Helmi and `Q50` represents the 50 qubit machine.
 
 
 ## Congratulations!
@@ -293,11 +293,11 @@ The full python script can be found below.
     # You can retrieve the job at a later date with backend.retrieve_job(job_id)
     # Uncomment the following lines to get more information about your submitted job
     # print("Job ID: ", job.job_id())
-    # print(result.request.circuits)
-    # exp_result = job.result()._get_experiment(circuit)
+	# print(result.circuits)
+    # exp_result = result._get_experiment("circuit_name")
     # print("Calibration Set ID: ", exp_result.calibration_set_id)
-    # print(result.request.qubit_mapping)
-    # print(result.request.shots)
+    # print(result.parameters.qubit_mapping)
+    # print(result.parameters.shots)
 
     counts = result.get_counts()
     print(counts)
@@ -341,11 +341,11 @@ The full python script can be found below.
     # You can retrieve the job at a later date with backend.retrieve_job(job_id)
     # Uncomment the following lines to get more information about your submitted job
     # print("Job ID: ", job.job_id())
-    # print(result.request.circuits)
-    # exp_result = job.result()._get_experiment(circuit)
-    # print("Calibration Set ID: ", exp_result.calibration_set_id)
-    # print(result.request.qubit_mapping)
-    # print(result.request.shots)
+	# print(result.circuits)
+    # exp_result = job.result()._get_experiment("circuit_name")
+    # print("Calibration Set ID: ", result.parameters.calibration_set_id)
+    # print(result.parameters.qubit_mapping)
+    # print(result.parameters.shots)
 
     counts = result.get_counts()
     print(counts)
